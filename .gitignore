@@ -54,3 +54,4 @@ apps/web/public/certificates/
 # Spec interna de planejamento — não versionado (contém dados institucionais)
 Master_Prompt.docx
 Master_Prompt.md
+.claude/
